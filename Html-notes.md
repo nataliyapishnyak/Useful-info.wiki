@@ -1,8 +1,4 @@
-``
-<html>
-    <head>
-        <title>first page</title>
-    </head>
+
     <body>
         <p>This is regular text </p>
         <p><b>bold text </b></p>
@@ -15,4 +11,4 @@
         <p><ins> inserted text </ins></p>
         <p><del> deleted text </del></p>
     </body>
-</html>
+
