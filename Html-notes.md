@@ -18,7 +18,6 @@
 </html>
 
 //////
-<body>
         <p>This is regular text </p>
         <p><b>bold text </b></p>
         <p><big> big text </big></p>
@@ -29,4 +28,3 @@
         <p><sup> superscripted text </sup></p>
         <p><ins> inserted text </ins></p>
         <p><del> deleted text </del></p>
-    </body>
